@@ -1,0 +1,34 @@
+## Professional Visual Studio and C# Gitignore ##
+
+# Target directories (Build outputs)
+/**/bin/
+/**/obj/
+
+# Visual Studio cache, options, and user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains IDE files
+.idea/
+*.sln.iml
+
+# Visual Studio Code settings
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# NuGet Packages
+*.nupkg
+**/packages/
+!**/packages/repositories.config
+
+# Operating System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
